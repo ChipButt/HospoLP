@@ -142,6 +142,69 @@
       "type": "prospect-demo",
       "visible": true,
       "url": "samples/valkyrie-evesham/"
+    },
+    {
+      "slug": "golden-cross-harvington",
+      "name": "The Golden Cross · Harvington",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/golden-cross-harvington/"
+    },
+    {
+      "slug": "three-tuns-henley-in-arden",
+      "name": "The Three Tuns · Henley-in-Arden",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/three-tuns-henley-in-arden/"
+    },
+    {
+      "slug": "studley-tap-house",
+      "name": "Studley Tap House · Studley",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/studley-tap-house/"
+    },
+    {
+      "slug": "millers-arms-pershore",
+      "name": "The Millers Arms · Pershore",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/millers-arms-pershore/"
+    },
+    {
+      "slug": "talbot-inn-pershore",
+      "name": "The Talbot Inn · Pershore",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/talbot-inn-pershore/"
+    },
+    {
+      "slug": "eagle-redditch",
+      "name": "The Eagle · Crabbs Cross · Redditch",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/eagle-redditch/"
+    },
+    {
+      "slug": "park-inn-redditch",
+      "name": "The Park Inn · Headless Cross · Redditch",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/park-inn-redditch/"
+    },
+    {
+      "slug": "rising-sun-redditch",
+      "name": "The Rising Sun · Redditch",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/rising-sun-redditch/"
+    },
+    {
+      "slug": "black-tap-redditch",
+      "name": "Black Tap · Redditch",
+      "type": "prospect-demo",
+      "visible": true,
+      "url": "samples/black-tap-redditch/"
     }
   ]
 }
