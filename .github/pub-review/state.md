@@ -1,15 +1,15 @@
 # Hospitality review · 14 December 2026
 Inspect each existing demo first. Preserve distinctive work, accurate content, functionality, photos and branding, especially the separately designed Royal Oak. Replace only where the assessment warrants it. Follow brief.md in order. Explicit Chip approval per venue.
 
-Golden Cross — AWAITING_APPROVAL · latest site commit 784a13e4ed31823b03bef1dcc3ce58508bcb4b52 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. No approval yet.
+Golden Cross — APPROVED · latest site commit 784a13e4ed31823b03bef1dcc3ce58508bcb4b52 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. Chip approved and requested the next site on 14 December 2026.
 Benchmark checked in Chrome at desktop and 390px across Home, Drinks, Food, Events, Reviews, Hours and Visit. Distinctive signs, logo and awards, warm ivory, disciplined display typography, layered photography, event posters, menu detail, mobile navigation, compact times and clear directions. Food page currently announces future service.
 Golden Cross original five pages inspected on both. Keep routes, crossroads theme, green/gold, genuine pub images where useful, village, garden, dogs, ales, phone and directions. Rework repeated hero/vehicle shots, tiny horizontal mobile links, generic initial, redundant prompts, placeholder listings, absent times/menu and events, no favicon or local assets. All five need bespoke layouts.
 
 ## Queue
-Each row below is QUEUED at baseline 162dee0. For each, research/sources, assets, menus, pages, tests and deployment are pending, feedback and approval absent. Next action after predecessor approval is to inspect existing work and research that venue. No other issues assessed.
+Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources, assets, menus, pages, tests and deployment are pending, feedback and approval absent. Next action after predecessor approval is to inspect existing work and research that venue. No other issues assessed.
 | Venue | Existing route | Status |
 | --- | --- | --- |
-| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | QUEUED |
+| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | DEPLOYING |
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | QUEUED |
 | Studley Tap House | /samples/studley-tap-house/ | QUEUED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
@@ -62,4 +62,36 @@ Pages deployment 49324990055 and validation 49324989951 succeeded. Verified all 
 Chip wants food and drink to be among the most appealing pages for every pub. Carry that priority through the approval queue. Only Golden Cross authorised. The previous page buried a short list below a dated photo. Preserved its original address, #ales target, pub bar photo and first-person voice. Added house beer photography and tasting guide, quick links, drinks selection and an original packet of crisps illustration.
 - https://www.wyevalleybrewery.co.uk/our-beers/hpa/ confirms 4.0%, tasting notes, sweetness and bitterness both 3/5, barley and wheat. Product photo https://www.wyevalleybrewery.co.uk/media/5914/wvb-parallax-hpa-202603-01.jpg optimised as house-pint.webp. This is the brewer’s product image, not a photo of the venue. Confirm reproduction permission before commercial use.
 - https://www.admiraltaverns.co.uk/pubs/golden-cross-harvington/?pubid=37998 supports wine, spirits and no full menu. CAMRA branch award and venue profile above support HPA, guest rotation and snacks. No verified resumption of meals, prices or reopening date.
-- Reviewed 390, 701, 768 and 1440 captures, adjusted mobile crop and list wrapping. Chromium 320, 390, 701, 768, 1001, 1121, 1440 passed overflow, jump links, image decode and navigation tests. Axe reported no violations at four screenshot sizes. Pages deployment 49380692455 and validation 49380692312 passed. All 23 public files matched the tested build. Repeated Chromium and axe checks on the published responses. Await Chip’s approval.
+- Reviewed 390, 701, 768 and 1440 captures, adjusted mobile crop and list wrapping. Chromium 320, 390, 701, 768, 1001, 1121, 1440 passed overflow, jump links, image decode and navigation tests. Axe reported no violations at four screenshot sizes. Pages deployment 49380692455 and validation 49380692312 passed. All 23 public files matched the tested build. Repeated Chromium and axe checks on the published responses. Approved on 14 December.
+
+## The Royal Oak, Evesham · 14 December 2026
+Chip approved Golden Cross with “okay, next”. Royal Oak only. RESEARCHING → DESIGNING → BUILDING → TESTING → REFINING → DEPLOYING.
+Reviewed all eight previous pages at phone and desktop widths before changing them. Keep the timber façade, distinctive Cormorant and DM Sans editorial typography, ivory and gold, split photography, original history and terrace, mobile bar, embedded map and every route. Avoid rejected Fraunces and green. Replace miscaptioned bedrooms, dated contacts, hours and generic prose. Use the current black and gold oak identity with burgundy from the interiors. Static pages now work without scripting. First person throughout. Added accessible full-size gallery, Flutes, bookings and HTML menus. No changes to the QR path, showcase or shared code.
+- https://www.eveshamnoticeboard.co.uk/royal-oak-evesham/places-to-eat-drink/evesham/wr11-4re — pub profile, current logo, bar and food hours, rooms for dining, dog policy, Flutes, private hire, phone and WhatsApp. Supersedes older directory listings.
+- https://www.eveshamnoticeboard.co.uk/royal-oak-evesham-menu — seasonal à la carte dishes and prices. https://www.facebook.com/photo.php?fbid=122120994663490190 — Sunday board, courses, prices, concessions and extras. Using newer profile hours. Posters transcribed, no poster illustration used.
+- https://www.eveshamnoticeboard.co.uk/eveshamevents/christmas-meal-at-the-royal-oak-evesham and https://www.eveshamnoticeboard.co.uk/eveshamevents/christmas-day-at-the-royal-oak-old-proud-just-55 — two festive menus, sittings and email. Dated 2026 only.
+- Google Maps and https://www.facebook.com/profile.php?id=61594705713736 corroborate 5 Vine Street WR11 4RE and 07716 011888. Maps website theroyaloakevesham.com disconnected at Wix, no confirmed active alternate domain or Instagram. No invented drinks prices, events, children's dishes or accessibility claims. Confirm room availability, drinks list, any changes and rights before commercial use. Guest food, terrace and bedroom photos are historical. No calls or messages sent.
+- Historic England 1081337, CAMRA 153856 and Stonegate property details as recorded in docs/royal-oak-evesham-research.md support listing, 1645 legend, reopening and six rooms. This review supersedes the November note on hotlinks, contacts and food. Fonts locally licensed via Fontsource. oak.webp crops the original gold tree from logo.webp.
+
+### Local photography and logo
+- front · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/d7/0b/50/photo0jpg.jpg?h=-1&s=1&w=1400
+- room · https://www.useyourlocal.com/imgs/pubs/600x400/42117_20200519123503692298.jpeg
+- terrace · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/05/ff/14/d2/the-royal-oak.jpg?h=1000&s=1&w=1800
+- steak · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/e6/4a/e5/the-royal-oak.jpg?h=700&s=1&w=700
+- gables · https://www.useyourlocal.com/imgs/pubs/600x400/280520-093133_roak.jpg
+- flag · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/5d/ff/d2/facade-du-pub.jpg?h=1200&s=1&w=1200
+- baskets · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/06/26/89/cf/the-royal-oak.jpg?h=700&s=1&w=1200
+- starters · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/9e/db/6c/caption.jpg?w=1200&h=1200&s=1
+- pudding · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/9e/db/6d/caption.jpg?w=1200&h=1200&s=1
+- sunday · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/25/f4/29/38/the-royal-oak.jpg?w=1200&h=1200&s=1
+- logo · https://www.eveshamnoticeboard.co.uk/logos/profile/limage-836-258-photo.webp
+- table · https://www.facebook.com/photo.php?fbid=122118103761490190
+- fire · https://www.facebook.com/photo.php?fbid=122118103707490190
+- champagne · https://www.facebook.com/photo.php?fbid=122118103599490190
+- flutes · https://www.facebook.com/photo.php?fbid=122118103935490190
+- bar · https://www.facebook.com/photo.php?fbid=122118103845490190
+- booth · https://www.facebook.com/photo.php?fbid=122118103821490190
+- pump · https://www.facebook.com/photo.php?fbid=122118103629490190
+
+### Checks
+Compared with the recorded Bulls Head desktop/mobile inspection. Specific gold oak branding, current interiors, mobile menu and price legibility, richer table booking and meal detail, and preserved bespoke design. Reviewed screenshots of all eight pages plus menu variants at 390, 768 and 1440. Corrected tablet overflow, price alignment, column balance and duplicate accessible labels. Repeated Chromium checks at 320, 390, 768, 881, 1024, 1440. Images decoded, no horizontal overflow, navigation toggle, Escape, lightbox, menu switches and Sunday link passed. Axe clean at 390 and 1440. Verified internal links and indexing protection. Map iframe excluded during local tests, checked Google URL separately (HTTP 200). Next action — verify public deployment, then await Chip’s decision.
