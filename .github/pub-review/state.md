@@ -1,7 +1,7 @@
 # Hospitality review · 14 December 2026
 Inspect each existing demo first. Preserve distinctive work, accurate content, functionality, photos and branding, especially the separately designed Royal Oak. Replace only where the assessment warrants it. Follow brief.md in order. Explicit Chip approval per venue.
 
-Golden Cross — DEPLOYING · latest site commit bc35180217898dd6bf4519c4fee1390c9a780278 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. No approval yet.
+Golden Cross — AWAITING_APPROVAL · latest site commit bc35180217898dd6bf4519c4fee1390c9a780278 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. No approval yet.
 Benchmark checked in Chrome at desktop and 390px across Home, Drinks, Food, Events, Reviews, Hours and Visit. Distinctive signs, logo and awards, warm ivory, disciplined display typography, layered photography, event posters, menu detail, mobile navigation, compact times and clear directions. Food page currently announces future service.
 Golden Cross original five pages inspected on both. Keep routes, crossroads theme, green/gold, genuine pub images where useful, village, garden, dogs, ales, phone and directions. Rework repeated hero/vehicle shots, tiny horizontal mobile links, generic initial, redundant prompts, placeholder listings, absent times/menu and events, no favicon or local assets. All five need bespoke layouts.
 
@@ -55,3 +55,5 @@ AMENDMENTS_REQUIRED → TESTING → DEPLOYING. Chip rejected the original letter
 Chip requested publicans’ first-person voice except Meet the Publicans. Rewrote all five pages, captions and descriptions using we/our, retaining the third-person Meet Abbie & Bish profile and dated reopening announcement. Repeated six width tests and screenshot review, no errors or axe violations.
 
 Release log — bc35180217898dd6bf4519c4fee1390c9a780278 passed validation. Pages run 49324647729 first found no upload and then duplicate uploads on retry. The public site still had the earlier wording. Start a fresh Pages run with this record, then check all live files and navigation.
+
+Pages deployment 49324990055 and validation 49324989951 succeeded. Verified all 20 files at the original public destination match the amended version exactly. Chromium navigation through the downloaded public responses verified the new font, first-person pages, images and 390px widths. Await Chip’s explicit approval. No Royal Oak work authorised.
