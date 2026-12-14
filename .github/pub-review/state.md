@@ -1,0 +1,47 @@
+# Hospitality review · 14 December 2026
+Inspect each existing demo first. Preserve distinctive work, accurate content, functionality, photos and branding, especially the separately designed Royal Oak. Replace only where the assessment warrants it. Follow brief.md in order. Explicit Chip approval per venue.
+
+Golden Cross — DEPLOYING · original 162dee0 · no approval or feedback yet.
+Benchmark checked in Chrome at desktop and 390px across Home, Drinks, Food, Events, Reviews, Hours and Visit. Distinctive signs, logo and awards, warm ivory, disciplined display typography, layered photography, event posters, menu detail, mobile navigation, compact times and clear directions. Food page currently announces future service.
+Golden Cross original five pages inspected on both. Keep routes, crossroads theme, green/gold, genuine pub images where useful, village, garden, dogs, ales, phone and directions. Rework repeated hero/vehicle shots, tiny horizontal mobile links, generic initial, redundant prompts, placeholder listings, absent times/menu and events, no favicon or local assets. All five need bespoke layouts.
+
+## Queue
+Each row below is QUEUED at baseline 162dee0. For each, research/sources, assets, menus, pages, tests and deployment are pending, feedback and approval absent. Next action after predecessor approval is to inspect existing work and research that venue. No other issues assessed.
+| Venue | Existing route | Status |
+| --- | --- | --- |
+| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | QUEUED |
+| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | QUEUED |
+| Studley Tap House | /samples/studley-tap-house/ | QUEUED |
+| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
+| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
+| The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
+| The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
+| The Rising Sun, Redditch | /samples/rising-sun-redditch/ | QUEUED |
+| Black Tap, Redditch | /samples/black-tap-redditch/ | QUEUED |
+
+## Golden Cross research
+- https://www.facebook.com/p/The-golden-cross-inn-61581420455473/ matches WR11 8PQ, hosts and Instagram. Public profile lists 07512 709061 and thegoldencrossharvington@gmail.com. See 29 October 2026 update on structural works after 1 October farewell. 20 January post advertises 3 February pro pool. Old CAMRA Facebook destination unavailable.
+- https://www.instagram.com/thegoldencrossharvington/p/Deoz-RvNDEb/ refurbishment, 18 October. No later reopening verified. Do not promise opening, meals or future dates.
+- Google Search and Maps ChIJEYncFg7dcEgR2TsCKDceMbI match address, 01386 304505, wheelchair accessible entrance before works. Google Mon 16:30–22:30, Tue–Thu 16:30–22, Fri 11–14 and 16:30–22:30, Sat 14–23:30, Sun 14–22 differs from CAMRA. Verify with owners before publishing hours/access. Google showed Add website.
+- https://camra.org.uk/pubs/golden-cross-harvington-153869 and https://www.shakespeare.camra.org.uk/viewnode.php?id=7121 corroborate contact, facilities, bus, cask, no current meals despite meal icons. https://shakespeare.camra.org.uk/viewnode.php?id=267365 and https://eveshamobserver.co.uk/news/harvington-pub-blown-away-by-camra-award/ verify April 2025 takeover, HPA, rotating ales, award, activities.
+- https://www.harvington-history.org.uk/pubs/goldencross.htm map, census, archive. https://www.useyourlocal.com/pubs/golden-cross-evesham-42125/ confirms crossroads and handpulls. Tripadvisor d6678525 2026 review supports hosts and music. Historic food reviews and old menu claims unreliable. Restaurant Guru Harvington menu image is an old hours board. Google’s small bites post is Bledlow Ridge. No verified current priced menu. No functioning standalone website verified at www.goldencrossharvington.com or thegoldencrossharvington.com.
+
+## Image provenance
+Demo reference use only. Confirm reproduction rights and any required credits with each photographer/publisher and pub before commercial use. Archive views predate the refurbishment. No standalone current logo located. Sign and favicon are crops from the pub profile.
+
+- dusk · https://www.facebook.com/photo/?fbid=122097343245047348
+- sign · https://www.facebook.com/photo/?fbid=122097343245047348
+- icon · https://www.facebook.com/photo/?fbid=122097343245047348
+- window · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/9b/a4/d3/the-golden-cross.jpg?w=1200&h=1200&s=1
+- pumps · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/9a/e3/d0/the-golden-cross.jpg?w=1200&h=1200&s=1
+- archive · https://www.harvington-history.org.uk/pictures/harvington072l.jpg
+- old-sign · https://www.harvington-history.org.uk/pubs/johnlenchescider/sign02.jpg
+- award · https://beerengine-images.s3.eu-west-1.amazonaws.com/images/256/41871.jpg
+- bash · https://www.facebook.com/photo.php?fbid=122149923765047348
+- front · https://www.useyourlocal.com/imgs/pubs/600x400/310723-034831_6479349449-8b5296c5c6-b.jpg
+- locals · https://www.harvington-history.org.uk/facebook/17155957_10210269984604080_1579402837323576523_n.jpg (Harvington History, Wendy Clements)
+
+## Release check
+Research → design → build → testing → refinement complete for all five original pages. Local web fonts with licences, image sign and detailed village archive distinguish the identity. Home pairs twilight exterior with the real award. Responsive HTML drinks list uses house and rotating selections without speculative prices. What's On separates the regular programme and the archive. Visit covers refurbishment, phone, mobile, email and Maps. Footer only concept attribution. The existing visible manifest route remains unchanged.
+Compared with Bulls Head desktop and mobile. Reviewed Chromium screenshots of all pages at 390, 768, 1440. Refined drinks list framing and diary photography, then repeated. Also checked 320, 881, 1024. No overflow, image decode failures, missing relative targets or navigation toggle/Escape failures. Axe reported zero violations at 390 and 1440. Standard JS, JSON, structure and git whitespace checks passed. No calls placed or messages sent. Final content and image permissions still require owner confirmation before official use.
+Next action — verify Pages build and public URL against release, then request approval. No successor authorised.
