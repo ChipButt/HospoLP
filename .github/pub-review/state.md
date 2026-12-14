@@ -1,7 +1,7 @@
 # Hospitality review · 14 December 2026
 Inspect each existing demo first. Preserve distinctive work, accurate content, functionality, photos and branding, especially the separately designed Royal Oak. Replace only where the assessment warrants it. Follow brief.md in order. Explicit Chip approval per venue.
 
-Golden Cross — AWAITING_APPROVAL · latest site commit 0ee6a17a8503d5dc9b91ea384636289f96f855b9 · no approval or feedback yet.
+Golden Cross — DEPLOYING · latest site commit 0ee6a17a8503d5dc9b91ea384636289f96f855b9 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. No approval yet.
 Benchmark checked in Chrome at desktop and 390px across Home, Drinks, Food, Events, Reviews, Hours and Visit. Distinctive signs, logo and awards, warm ivory, disciplined display typography, layered photography, event posters, menu detail, mobile navigation, compact times and clear directions. Food page currently announces future service.
 Golden Cross original five pages inspected on both. Keep routes, crossroads theme, green/gold, genuine pub images where useful, village, garden, dogs, ales, phone and directions. Rework repeated hero/vehicle shots, tiny horizontal mobile links, generic initial, redundant prompts, placeholder listings, absent times/menu and events, no favicon or local assets. All five need bespoke layouts.
 
@@ -47,3 +47,6 @@ Compared with Bulls Head desktop and mobile. Reviewed Chromium screenshots of al
 Deployment verified on 14 December 2026. Validate website and Deploy website to GitHub Pages both succeeded. The unchanged QR route https://chipbutt.github.io/HospoLP/samples/golden-cross-harvington/ and all 23 published files matched the local build byte for byte. Chrome loaded all images on all five pages using the 390px navigation, reached #ales, exposed correct contact and Maps targets and returned home at 1440px. No unrelated changes.
 
 Next action — await Chip’s explicit approval or amendments. Only approval unlocks The Royal Oak, Evesham. Inspect that bespoke site first and preserve every feature already up to standard.
+
+## Amendment 1 · 14 December
+AMENDMENTS_REQUIRED → TESTING → DEPLOYING. Chip rejected the original lettering and dark green. Use legible letterforms and avoid the rejected type pairing across the queue. No other venue authorised. Switched all five pages to locally hosted Source Sans 3, cream header, navy and gold. Preserved wording, photos and routes. Inspected captures at 390, 768 and 1440. Also tested 320, 881 and 1121. No width overflow, font or image failures. Menu and Escape passed. Axe reported no violations at 390 and 1440.
