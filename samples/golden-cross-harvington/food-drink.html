@@ -12,6 +12,7 @@
   <link href="media/icon.png" rel="icon"/>
   <link as="font" crossorigin="" href="media/source-sans-3.woff2" rel="preload" type="font/woff2"/>
   <link href="cross.css?v=2" rel="stylesheet"/>
+  <link rel="stylesheet" href="bar.css"/>
   <script defer="" src="nav.js">
   </script>
  </head>
@@ -62,79 +63,66 @@
    </div>
   </header>
   <main id="main">
-   <section class="wrap pair top">
-    <figure class="pumps">
-     <img alt="A pint beside the handpulls at the Golden Cross" fetchpriority="high" src="media/pumps.webp"/>
-     <figcaption>
-      Behind our bar before the refurbishment
-     </figcaption>
-    </figure>
-    <div>
-     <h1>
-      At the bar
-     </h1>
-     <p class="lead">
-      When we took over, we had one ale on the bar. We made room for two more and earned our Cask Marque accreditation in October 2025.
-     </p>
-     <a class="more" href="#ales">
-      See our drinks list
-      <span aria-hidden="true">
-       →
-      </span>
-     </a>
+   <div class="board">
+    <div class="wrap board-top">
+     <h1>Food &amp; drink</h1>
+     <div class="jump" role="navigation" aria-label="Food and drink sections">
+      <a href="#ales">House ale</a><a href="#bar">Drinks list</a><a href="#snacks">Bar snacks</a>
+     </div>
+    </div>
+   </div>
+   <section id="ales" aria-labelledby="pint-title">
+    <picture>
+     <img src="media/house-pint.webp" width="1500" height="1124" fetchpriority="high" alt="A pint of pale gold HPA with a white head beside the Wye Valley pump clip"/>
+    </picture>
+    <div class="pint-copy">
+     <p class="location">Our house pint</p>
+     <h2 id="pint-title">Wye Valley HPA</h2>
+     <p class="brew">Hereford Pale Ale <span>4.0% ABV</span></p>
+     <p>HPA is the beer we always come back to. It pours a pale straw colour, with a hint of citrus on the nose and a smooth, gently bitter finish.</p>
+     <div class="taste">
+      <div>Sweetness <meter value="3" min="0" max="5" aria-label="Sweetness" aria-valuetext="3 out of 5">3/5</meter></div>
+      <div>Bitterness <meter value="3" min="0" max="5" aria-label="Bitterness" aria-valuetext="3 out of 5">3/5</meter></div>
+     </div>
+     <p class="grain">Contains barley and wheat.</p>
     </div>
    </section>
-   <section class="tint" id="ales">
-    <div class="menu wrap">
-     <h2>
-      Cask ales
-     </h2>
+   <aside class="works"><div class="wrap">
+    <p>Here’s what we served before the refurbishment. Please check with us before visiting.</p>
+    <a class="more" href="visit.html">Reopening news <span aria-hidden="true">→</span></a>
+   </div></aside>
+   <section id="bar" class="wrap counter" aria-labelledby="counter-title">
+    <div>
+     <h2 id="counter-title">Behind our bar</h2>
+     <p>We started with one cask ale, made room for three and earned our Cask Marque accreditation in October 2025.</p>
+    </div>
+    <figure>
+     <img src="media/pumps.webp" width="1200" height="1200" loading="lazy" alt="Pints on the wooden counter in front of our beer taps"/>
+     <figcaption>Our bar on Village Street before the refurbishment</figcaption>
+    </figure>
+    <div class="selection">
+     <h3>On the handpulls</h3>
      <dl>
-      <dt>
-       Wye Valley HPA
-      </dt>
-      <dd>
-       Hereford Pale Ale is our house pint.
-      </dd>
-      <dt>
-       Timothy Taylor’s
-      </dt>
-      <dd>
-       We rotate the beers from this Yorkshire brewery on our second handpull.
-      </dd>
-      <dt>
-       Guest ale
-      </dt>
-      <dd>
-       We keep the third handpull free for a guest beer that changes with each cask.
-      </dd>
+      <dt>Wye Valley HPA <span>4.0%</span></dt>
+      <dd>Our house pale ale from Herefordshire.</dd>
+      <dt>Timothy Taylor’s</dt>
+      <dd>Our second handpull is for a changing ale from this Yorkshire brewery.</dd>
+      <dt>Guest ale</dt>
+      <dd>We change the third beer with each cask. Ask us what’s just gone on.</dd>
      </dl>
-     <h2>
-      More from the bar
-     </h2>
-     <dl>
-      <dt>
-       Cider &amp; lager
-      </dt>
-      <dd>
-       We also stock wine and soft drinks.
-      </dd>
-      <dt>
-       Bar snacks
-      </dt>
-      <dd>
-       We’ve got crisps to go with your pint. We don’t currently serve meals.
-      </dd>
-     </dl>
-     <p>
-      This is what we served before the refurbishment. Give us a ring to see what’ll be on when we reopen.
-     </p>
-     <a class="more" href="visit.html">
-      Check reopening news
-      <span aria-hidden="true">
-       →
-      </span>
-     </a>
+     <h3>Other drinks</h3>
+     <ul><li>Lager</li><li>Cider</li><li>Wine</li><li>Spirits</li><li>Soft drinks</li></ul>
+    </div>
+   </section>
+   <section id="snacks" aria-labelledby="snack-title">
+    <div class="wrap bite">
+     <img src="media/crisps.svg" alt="" width="440" height="300" loading="lazy"/>
+     <div>
+      <h2 id="snack-title">Bar snacks</h2>
+      <p class="lead">A packet of crisps, torn open down the middle and shared around the table. That’s how we like ours.</p>
+      <p>We keep a selection of snacks behind the bar. We don’t currently serve meals.</p>
+      <a class="more" href="tel:+441386304505">Call us on 01386 304505 <span aria-hidden="true">→</span></a>
+     </div>
     </div>
    </section>
   </main>

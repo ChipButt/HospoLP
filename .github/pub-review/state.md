@@ -1,7 +1,7 @@
 # Hospitality review · 14 December 2026
 Inspect each existing demo first. Preserve distinctive work, accurate content, functionality, photos and branding, especially the separately designed Royal Oak. Replace only where the assessment warrants it. Follow brief.md in order. Explicit Chip approval per venue.
 
-Golden Cross — AWAITING_APPROVAL · latest site commit bc35180217898dd6bf4519c4fee1390c9a780278 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. No approval yet.
+Golden Cross — DEPLOYING · latest site commit bc35180217898dd6bf4519c4fee1390c9a780278 · Chip dislikes the unusual letter shapes throughout and the dark green. Avoid this type pairing in future demos. No approval yet.
 Benchmark checked in Chrome at desktop and 390px across Home, Drinks, Food, Events, Reviews, Hours and Visit. Distinctive signs, logo and awards, warm ivory, disciplined display typography, layered photography, event posters, menu detail, mobile navigation, compact times and clear directions. Food page currently announces future service.
 Golden Cross original five pages inspected on both. Keep routes, crossroads theme, green/gold, genuine pub images where useful, village, garden, dogs, ales, phone and directions. Rework repeated hero/vehicle shots, tiny horizontal mobile links, generic initial, redundant prompts, placeholder listings, absent times/menu and events, no favicon or local assets. All five need bespoke layouts.
 
@@ -57,3 +57,9 @@ Chip requested publicans’ first-person voice except Meet the Publicans. Rewrot
 Release log — bc35180217898dd6bf4519c4fee1390c9a780278 passed validation. Pages run 49324647729 first found no upload and then duplicate uploads on retry. The public site still had the earlier wording. Start a fresh Pages run with this record, then check all live files and navigation.
 
 Pages deployment 49324990055 and validation 49324989951 succeeded. Verified all 20 files at the original public destination match the amended version exactly. Chromium navigation through the downloaded public responses verified the new font, first-person pages, images and 390px widths. Await Chip’s explicit approval. No Royal Oak work authorised.
+
+## Amendment 3 · Food & drink
+Chip wants food and drink to be among the most appealing pages for every pub. Carry that priority through the approval queue. Only Golden Cross authorised. The previous page buried a short list below a dated photo. Preserved its original address, #ales target, pub bar photo and first-person voice. Added house beer photography and tasting guide, quick links, drinks selection and an original packet of crisps illustration.
+- https://www.wyevalleybrewery.co.uk/our-beers/hpa/ confirms 4.0%, tasting notes, sweetness and bitterness both 3/5, barley and wheat. Product photo https://www.wyevalleybrewery.co.uk/media/5914/wvb-parallax-hpa-202603-01.jpg optimised as house-pint.webp. This is the brewer’s product image, not a photo of the venue. Confirm reproduction permission before commercial use.
+- https://www.admiraltaverns.co.uk/pubs/golden-cross-harvington/?pubid=37998 supports wine, spirits and no full menu. CAMRA branch award and venue profile above support HPA, guest rotation and snacks. No verified resumption of meals, prices or reopening date.
+- Reviewed 390, 701, 768 and 1440 captures, adjusted mobile crop and list wrapping. Chromium 320, 390, 701, 768, 1001, 1121, 1440 passed overflow, jump links, image decode and navigation tests. Axe reported no violations at four screenshot sizes. Next verify Pages, then await approval.

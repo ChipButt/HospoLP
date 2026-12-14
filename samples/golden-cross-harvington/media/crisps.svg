@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 300" fill="none" stroke="#1b2a40" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <pattern id="etch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(34)"><path d="M0 0V5" stroke-width="1.5"/></pattern>
+  <g id="potato" stroke-width="2">
+   <path fill="#d69432" d="M-42-4C-27-29 17-33 39-9Q49 4 29 19Q3 35-32 16Q-46 8-42-4Z"/>
+   <path fill="#ffdc84" d="M-42-4C-25-13-17-34 15-27 Q36-25 39-9 C27-14 22 16-4 16 Q-31 18-42-4Z"/>
+   <path fill="url(#etch)" stroke="none" d="M-39 4Q-10 28 12 13L32-4Q33 3 19 18Q-5 38-39 4"/>
+   <path stroke-width="1.1" d="M-32-4Q-16-18-4-19M-27-1Q-12-14-8-13M-19 7L-12 1M-14 8L-10 5M8-16L11-17M16-10L18-11M6 4L9 2"/>
+  </g>
+ </defs>
+ <ellipse cx="216" cy="253" rx="187" ry="12" stroke="none" fill="#c89345" opacity=".34"/>
+ <g stroke-width="2.5" transform="rotate(-7 208 145)">
+  <path fill="#1b2a40" d="M84 40L317 48L309 71L329 99L320 130L328 181L320 224L333 253L84 243L100 216L83 168L94 131L76 92L92 67Z"/>
+  <path stroke="#f0b348" d="M92 49L309 57M95 59L306 66M99 225L315 233M94 234L320 242"/>
+  <path fill="#fff6dc" d="M94 125L115 78L171 94L223 75L270 86L308 74L344 104L299 152L311 200L257 223L208 205L154 219L124 200L70 189L100 159Z"/>
+  <path fill="url(#etch)" d="M94 125L115 78L149 120L220 92L308 74L293 119L311 200L269 187L244 217L192 199L154 219L124 200L106 156Z"/>
+  <path stroke="#f0b348" stroke-width="1.4" d="M93 96L102 121M102 83L100 104M105 211L137 220M115 215L125 216M312 218L303 209M311 210L307 206"/>
+  <use href="#potato" transform="translate(166 103) rotate(21)"/>
+  <use href="#potato" transform="translate(247 106) rotate(-32) scale(1.2)"/>
+  <use href="#potato" transform="translate(270 153) rotate(70)"/>
+  <use href="#potato" transform="translate(140 151) rotate(-57)"/>
+  <use href="#potato" transform="translate(174 179) rotate(19)"/>
+  <use href="#potato" transform="translate(239 182) rotate(-23)"/>
+  <use href="#potato" transform="translate(203 132) rotate(-15) scale(1.1)"/>
+ </g>
+ <use href="#potato" transform="translate(342 226) rotate(-13)"/>
+ <use href="#potato" transform="translate(380 170) rotate(43) scale(.75)"/>
+ <use href="#potato" transform="translate(69 219) rotate(27) scale(.76)"/>
+ <path fill="#ebb553" stroke-width="1.8" d="M358 115L372 109L369 121ZM45 181L55 174L56 186ZM279 264L291 255L298 263ZM400 211L393 216L390 204Z"/>
+ <path stroke-width="2" d="M57 117L38 110M64 103L52 85M50 130H30M340 60L361 46M346 75L372 73M328 48L340 29"/>
+</svg>
