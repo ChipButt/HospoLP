@@ -1,7 +1,7 @@
 # Hospitality review · 14 December 2026
 Inspect each existing demo first. Preserve distinctive work, accurate content, functionality, photos and branding, especially the separately designed Royal Oak. Replace only where the assessment warrants it. Follow brief.md in order. Explicit Chip approval per venue.
 
-Golden Cross — DEPLOYING · original 162dee0 · no approval or feedback yet.
+Golden Cross — AWAITING_APPROVAL · latest site commit 0ee6a17a8503d5dc9b91ea384636289f96f855b9 · no approval or feedback yet.
 Benchmark checked in Chrome at desktop and 390px across Home, Drinks, Food, Events, Reviews, Hours and Visit. Distinctive signs, logo and awards, warm ivory, disciplined display typography, layered photography, event posters, menu detail, mobile navigation, compact times and clear directions. Food page currently announces future service.
 Golden Cross original five pages inspected on both. Keep routes, crossroads theme, green/gold, genuine pub images where useful, village, garden, dogs, ales, phone and directions. Rework repeated hero/vehicle shots, tiny horizontal mobile links, generic initial, redundant prompts, placeholder listings, absent times/menu and events, no favicon or local assets. All five need bespoke layouts.
 
@@ -44,4 +44,6 @@ Demo reference use only. Confirm reproduction rights and any required credits wi
 ## Release check
 Research → design → build → testing → refinement complete for all five original pages. Local web fonts with licences, image sign and detailed village archive distinguish the identity. Home pairs twilight exterior with the real award. Responsive HTML drinks list uses house and rotating selections without speculative prices. What's On separates the regular programme and the archive. Visit covers refurbishment, phone, mobile, email and Maps. Footer only concept attribution. The existing visible manifest route remains unchanged.
 Compared with Bulls Head desktop and mobile. Reviewed Chromium screenshots of all pages at 390, 768, 1440. Refined drinks list framing and diary photography, then repeated. Also checked 320, 881, 1024. No overflow, image decode failures, missing relative targets or navigation toggle/Escape failures. Axe reported zero violations at 390 and 1440. Standard JS, JSON, structure and git whitespace checks passed. No calls placed or messages sent. Final content and image permissions still require owner confirmation before official use.
-Next action — verify Pages build and public URL against release, then request approval. No successor authorised.
+Deployment verified on 14 December 2026. Validate website and Deploy website to GitHub Pages both succeeded. The unchanged QR route https://chipbutt.github.io/HospoLP/samples/golden-cross-harvington/ and all 23 published files matched the local build byte for byte. Chrome loaded all images on all five pages using the 390px navigation, reached #ales, exposed correct contact and Maps targets and returned home at 1440px. No unrelated changes.
+
+Next action — await Chip’s explicit approval or amendments. Only approval unlocks The Royal Oak, Evesham. Inspect that bespoke site first and preserve every feature already up to standard.
