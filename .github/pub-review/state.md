@@ -9,7 +9,7 @@ Golden Cross original five pages inspected on both. Keep routes, crossroads them
 Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources, assets, menus, pages, tests and deployment are pending, feedback and approval absent. Next action after predecessor approval is to inspect existing work and research that venue. No other issues assessed.
 | Venue | Existing route | Status |
 | --- | --- | --- |
-| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | DEPLOYING |
+| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | AWAITING_APPROVAL |
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | QUEUED |
 | Studley Tap House | /samples/studley-tap-house/ | QUEUED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
@@ -95,3 +95,5 @@ Reviewed all eight previous pages at phone and desktop widths before changing th
 
 ### Checks
 Compared with the recorded Bulls Head desktop/mobile inspection. Specific gold oak branding, current interiors, mobile menu and price legibility, richer table booking and meal detail, and preserved bespoke design. Reviewed screenshots of all eight pages plus menu variants at 390, 768 and 1440. Corrected tablet overflow, price alignment, column balance and duplicate accessible labels. Repeated Chromium checks at 320, 390, 768, 881, 1024, 1440. Images decoded, no horizontal overflow, navigation toggle, Escape, lightbox, menu switches and Sunday link passed. Axe clean at 390 and 1440. Verified internal links and indexing protection. Map iframe excluded during local tests, checked Google URL separately (HTTP 200). Next action — verify public deployment, then await Chip’s decision.
+
+Release 309fa4a760d7408e688571181a3d7c4429241a01 · Validate website 49423225969 and Pages 49423225932 succeeded. Original QR https://chipbutt.github.io/HospoLP/samples/royal-oak-evesham/ and all 34 files matched the tested version byte for byte. Live Chrome followed See our menus and switched between three menu views. Repeated six-width Chromium tests on published responses, including image decoding, gallery, navigation and axe at 390/1440. Locally simulated 24, 25 and 26 December for seasonal menu retirement. No pending site changes. AWAITING_APPROVAL. Next action — await Chip’s explicit approval or amendments. Three Tuns remains queued.
