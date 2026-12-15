@@ -13,8 +13,8 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
 | Studley Tap House | /samples/studley-tap-house/ | APPROVED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | APPROVED |
-| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | AWAITING_APPROVAL |
-| The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
+| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | APPROVED |
+| The Eagle, Redditch | /samples/eagle-redditch/ | DEPLOYING |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
 | The Rising Sun, Redditch | /samples/rising-sun-redditch/ | QUEUED |
 | Black Tap, Redditch | /samples/black-tap-redditch/ | QUEUED |
@@ -207,3 +207,21 @@ Release a07235df992bf06061e22d636c6d2a3e403d918d · Validation 49477654966 and P
 Retested 50 page and viewport combinations in Chromium, inspected all pages at 390/768/1440, axe clean. Navigation, Escape, filter options, credits, jumps, unique main images (16), file paths, robots and repository checks passed. Next verify Pages.
 
 Amended release b19ac69316dd410f979d7a8f6ef2fe5150e73597 · Validation 49483591779 and Pages 49483591838 succeeded. QR destination and all 29 files matched tested bytes. Live Chromium passed all five pages at 390/768/1440 including Drinks navigation, credits, Escape, images, filters, jumps and axe. AWAITING_APPROVAL. Next action — await Chip’s approval or amendments. The Eagle remains queued.
+
+15 December 2026 · Chip approved the amended Talbot (b19ac69316dd410f979d7a8f6ef2fe5150e73597) and authorised The Eagle only. Retain a clear distinction between unverified food and confirmed service. Seek varied photos and check dates.
+
+## The Eagle · Crabbs Cross, Redditch
+RESEARCHING → DESIGNING → BUILDING → TESTING → REFINING
+All five existing pages inspected at mobile and desktop before changes. Kept original QR, filenames, two genuine exterior shots (corrected broken remote image encodings), Crabbs Cross welcome, phone, map, dogs, history, blue/gold palette and DM Sans. Replaced E initial with crop of actual wooden eagle, added Barlow Condensed pub sign typography, distinct music and darts prints and locally hosted photography. Replaced repeated exterior imagery, generic filler and small links. Home, The pub including Meet the publicans, Drinks, What’s on, Visit complete. Same food-drink.html path for Drinks. No claimed meals or unsupported menus.
+- https://camra.org.uk/pubs/eagle-redditch-153969 (updated December 2025) — 335 Evesham Road B97 5JA, 01527 541956, two rooms, historical photos, dogs, sport, family garden, changing cask examples, explicitly no food. https://www.pubsgalore.co.uk/pubs/42302/ corroborates handpulls and darts. Old review price excluded. https://www.useyourlocal.com/pubs/eagle-inn-redditch-25416/ older staff details superseded.
+- https://www.facebook.com/theeagleinnevesham/ profile verified. Garden and eagle from profile image, carved sign. https://www.restaurants10.com/GB/Redditch/432555193605386/The-Eagle---Redditch and https://www.foodyas.com/GB/Redditch/432555193605386/The-Eagle---Redditch reproduce pub posts. Andy and Theresa signed the Nov 29 2026 thank-you. Used listed hours alongside recent posts over conflicting CAMRA, no upcoming dates assumed. Garden detail only. Limited Facebook gallery access, Dec image unavailable. No verified current interior photos, portraits, independent website, Instagram, priced menu or accessibility details found. Check hours, current line-up and photo rights before commercial launch. https://bustimes.org/stops/2000G632086 for routes 12 and 13.
+- https://www.theakstons.co.uk/pages/best-bitter and https://www.carlsbergmarstons.co.uk/products/marstons/marston-s-pedigree/ for brewery notes, ABV and product artwork. Ingredient and name notes paraphrased. Brewery photos captioned. Source URLs below.
+- front https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiUkVEXC9SRUQrMTM1NS0xNjY5MjEtMjQwMC0yMDEwLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjAwMCwiaGVpZ2h0IjoxNjc1LCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGx9fQ==
+- archive https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiUkVEXC9SRUQrMTM1NS02NjQtNjAwLTM5OC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjYwMCwiaGVpZ2h0IjozOTgsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19
+- casks https://www.theakstons.co.uk/cdn/shop/files/Soaking_Barrels.jpg?v=1635940895
+- pedigree https://carlsberg-group-2022.euwest01.umbraco.io/media/cfqb1oih/uk_marstons-pedigree.png
+- clip https://cdn.shopify.com/s/files/1/0602/4056/0354/files/Pump_clip_2018_BEST_BITTER_RGB_480x480.png?v=1662479350
+- bitter https://www.theakstons.co.uk/cdn/shop/files/Theakston.October2020.278.jpg?v=1634917232
+- pull https://www.theakstons.co.uk/cdn/shop/files/Theakston.October2020.276.jpg?v=1635177709
+
+Compared identity, layout, imagery, copy, dining relevance, drink depth, navigation and usability to recorded Bulls Head benchmark. Reviewed 15 screenshots in Chromium at 390/768/1440, refined historic image, garden, beer and frontage framing, beer notes, routes and copy. Repeated across 10 widths 320–1440, 50 pages passed. Zero axe violations at three review widths. No overflow, missing images or repeated main images. Navigation, Escape, beer notes, anchors, UK weekday hours shared with Visit, JS, phone targets, map destination, internal links, noindex, JSON and required repo files checked. Next action — verify Pages.
