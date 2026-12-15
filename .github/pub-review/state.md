@@ -10,7 +10,7 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | Venue | Existing route | Status |
 | --- | --- | --- |
 | The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
-| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | DEPLOYING |
+| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | AWAITING_APPROVAL |
 | Studley Tap House | /samples/studley-tap-house/ | QUEUED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
@@ -123,3 +123,5 @@ Reviewed all five original pages in Chromium at 390 and 1440. Preserve navy/gold
 - pale · https://cdn10.localdatacdn.com/warwickshire/henley-in-arden/144238/original/pFnkF6ILql.jpg
 
 Against the recorded Bulls Head benchmark, reviewed the sign, colour, photography, type, menu detail, useful visit information and mobile usability. Inspected screenshots of Home, The pub, Food & drink, What’s on and Visit at 390, 768 and 1440. Refined type spacing, title wrapping and mobile opening hours priority. Retested 320, 375, 390, 701, 768, 881, 901, 1024, 1061, 1280 and 1440. No overflow or image failures. Navigation, Escape, galleries, menu jumps, internal targets, phone and direction URLs passed. Axe reported zero violations at 390, 768 and 1440. No calls made. Next action — check release and request approval.
+
+Release de2213308f84184f30e86275421bc6d9641ddb8f · Validation 49433547603 and Pages 49433547890 succeeded. QR https://chipbutt.github.io/HospoLP/samples/three-tuns-henley-in-arden/ and all 28 files matched the tested version. Repeated 11 widths, axe scans and keyboard checks on published responses. Rechecked all mobile links waiting for network idle and decoded images. Direct live Chromium loaded the QR page, opened Food & drink and jumped to the wine board. AWAITING_APPROVAL. Next action — await Chip’s explicit approval or amendments. Studley Tap House remains queued.
