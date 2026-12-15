@@ -12,7 +12,7 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
 | Studley Tap House | /samples/studley-tap-house/ | APPROVED |
-| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | DEPLOYING |
+| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | AWAITING_APPROVAL |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
@@ -166,3 +166,5 @@ Sources and asset register (WebP basenames)
 - https://www.slapmag.co.uk/music-sessions/ and https://www.useyourlocal.com/pubs/millers-arms-pershore-108594/ for folk and music. Confirm dates, times, current menu, artwork and image permissions with owner before commercial use.
 
 Compared with Bulls Head benchmark review for identity, layout, photography, legibility, dining depth, copy and usability. Inspected full Chromium screenshots for each page at 390/768/1440, refined beer and musician crops, footer links and food navigation. Retested across 12 widths from 320 to 1440. All 60 page checks passed including image decoding, overflow, navigation, Escape, 12 menu prices, jump links and beer details as applicable. Zero axe violations at three screenshot widths. Internal paths, fragments, phone targets, robots, JS syntax, JSON and required repository files passed. Next action — verify public deployment.
+
+Release 94636e7932a7cc2196e1c16cc69126dc4af4df7f · Validation 49465891554 and Pages 49465891526 succeeded. QR https://chipbutt.github.io/HospoLP/samples/millers-arms-pershore/ and 26 files matched tested bytes. Live Chromium passed all five pages at 390/768/1440 including menu navigation, Escape, prices, jump links, beer details, images and axe. AWAITING_APPROVAL. Next action — await Chip’s approval or amendments. The Talbot Inn remains queued.
