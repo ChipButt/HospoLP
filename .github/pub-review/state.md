@@ -12,8 +12,8 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
 | Studley Tap House | /samples/studley-tap-house/ | APPROVED |
-| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | AWAITING_APPROVAL |
-| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
+| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | APPROVED |
+| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | DEPLOYING |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
 | The Rising Sun, Redditch | /samples/rising-sun-redditch/ | QUEUED |
@@ -168,3 +168,29 @@ Sources and asset register (WebP basenames)
 Compared with Bulls Head benchmark review for identity, layout, photography, legibility, dining depth, copy and usability. Inspected full Chromium screenshots for each page at 390/768/1440, refined beer and musician crops, footer links and food navigation. Retested across 12 widths from 320 to 1440. All 60 page checks passed including image decoding, overflow, navigation, Escape, 12 menu prices, jump links and beer details as applicable. Zero axe violations at three screenshot widths. Internal paths, fragments, phone targets, robots, JS syntax, JSON and required repository files passed. Next action — verify public deployment.
 
 Release 94636e7932a7cc2196e1c16cc69126dc4af4df7f · Validation 49465891554 and Pages 49465891526 succeeded. QR https://chipbutt.github.io/HospoLP/samples/millers-arms-pershore/ and 26 files matched tested bytes. Live Chromium passed all five pages at 390/768/1440 including menu navigation, Escape, prices, jump links, beer details, images and axe. AWAITING_APPROVAL. Next action — await Chip’s approval or amendments. The Talbot Inn remains queued.
+
+15 December 2026 · Chip accepted The Millers Arms for now (94636e7932a7cc2196e1c16cc69126dc4af4df7f) and authorised The Talbot Inn only.
+
+## The Talbot Inn · Pershore
+RESEARCHING → DESIGNING → BUILDING → TESTING → REFINING
+Inspected all five original live pages on desktop and mobile. Both remote images failed, navigation was cramped, generic T and unverified placeholders throughout. Preserve the welcome, real fire, dog policy, phone, map, all routes and gold accents. Recovered CAMRA frontage from correct WOR/1274 image and replaced unavailable Historic England remote image with verified archive photographs. Painted hound from the actual hanging sign, navy and gold, Source Serif 4 and Manrope. Home, The pub, Food & drink, What’s on and Visit completed in publican voice.
+
+Research, evidence and WebP source register
+- https://camra.org.uk/pubs/talbot-inn-pershore-111210 (survey 31 January 2025) and https://www.westmidlands.camra.org.uk/viewnode.php?id=74111 — bar times, 52 Newlands WR10 1BW, 01386 553575, 3 regular casks plus changing HPA, real fire, garden, dog friendly, parking, games, music, sports TV, lunch. Phone also supported by https://www.pubsgalore.co.uk/pubs/42287/ over inconsistent secondary listings. Original Google Maps query returned 200.
+- https://historicengland.org.uk/listing/the-list/list-entry/1104243 — listed inn, probable C16 origins, sign and timber framing. Geograph via Wikimedia Commons, CC BY-SA 2.0, linked attribution and derivative terms in footer. inn/sign/hound/plaque by P L Chadwick, street by Philip Halling, newlands by Nigel Cox. Archive photography. No verified recent interior, food, garden, event photos or independent logo file. Product photographs illustrate beers only.
+- https://www.inapub.co.uk/pubs/in/worcestershire/~/venues/the-talbot/pershore/wr101bw/59001 supports lunch, music, Guinness, cider, wine and hot drinks. No menu details. https://www.useyourlocal.com/pubs/talbot-pershore-42083/ no menu or dated events. Facebook https://www.facebook.com/Talbot-Inn-114881911901310/ login only. No verified official website, Instagram, Tripadvisor menu, access specifications, current publican names or forthcoming dates found. No prices, dishes or specific fixtures invented. Confirm current offers, telephone, hours, lunch and third-party image rights before commercial launch.
+- CAMRA beer tasting notes https://camra.org.uk/beers/2598 (London Pride), /5364 (Butty Bach), /6846 (Doom Bar), /5370 (HPA). https://www.wyevalleybrewery.co.uk/our-beers/ and https://www.wyevalleybrewery.co.uk/media/5983/allergens-sheet.pdf for brewery media and strengths.
+- l0 https://commons.wikimedia.org/wiki/File:Pershore,_Newlands_-_geograph.org.uk_-_861353.jpg
+- l3 https://commons.wikimedia.org/wiki/File:The_Talbot_(1),_52_Newlands,_Pershore,_Worcs_-_geograph.org.uk_-_6249829.jpg
+- l4 https://commons.wikimedia.org/wiki/File:The_Talbot_(2)_-_sign,_52_Newlands,_Pershore,_Worcs_-_geograph.org.uk_-_6249844.jpg
+- l5 https://commons.wikimedia.org/wiki/File:The_Talbot_(3)_-_West_Country_Ales_plaque,_52_Newlands,_Pershore,_Worcs_-_geograph.org.uk_-_6249977.jpg
+- l6 https://commons.wikimedia.org/wiki/File:The_Talbot,_Pershore_-_geograph.org.uk_-_3397278.jpg
+- door https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiV09SXC9XT1IrMTI3NC01NjQ0My02MDAtNDQ4LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NjAwLCJoZWlnaHQiOjQ0OCwiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsfX0=
+- pride https://d1xazm4ciuc8uf.cloudfront.net/1390/conversions/Fullers-LondonPride-9x16.jpg
+- doom https://d1xazm4ciuc8uf.cloudfront.net/1225/conversions/Sharps_DoomBar-1-9x16.jpg
+- hpa https://www.wyevalleybrewery.co.uk/media/5699/hpa-listing.png
+- pale https://www.wyevalleybrewery.co.uk/media/5792/wvb-web-hero-image-hpa-202510-01.jpg
+- butty https://www.wyevalleybrewery.co.uk/media/5696/buttybach-listing.png
+- bach https://www.wyevalleybrewery.co.uk/media/5801/wvb-web-hero-image-butty-202510-01.jpg
+
+Reviewed all pages against recorded Bulls Head criteria for brand, photography, copy, navigation, menu usability and overall finish. Checked 15 full-page screenshots at 390/768/1440. Refined the pump crops, mobile filters, copy and arrow rendering. Repeated 50 Chromium page tests across 10 widths from 320 to 1440. No overflow or missing images. Tested navigation, Escape, credits, food anchors and all five ale selections, zero axe violations at 390/768/1440. Internal links, fragments, phone hrefs, robots, JS, JSON and required file checks passed. Next action — verify release.
