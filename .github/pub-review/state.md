@@ -10,8 +10,8 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | Venue | Existing route | Status |
 | --- | --- | --- |
 | The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
-| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | AWAITING_APPROVAL |
-| Studley Tap House | /samples/studley-tap-house/ | QUEUED |
+| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
+| Studley Tap House | /samples/studley-tap-house/ | DEPLOYING |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
@@ -125,3 +125,25 @@ Reviewed all five original pages in Chromium at 390 and 1440. Preserve navy/gold
 Against the recorded Bulls Head benchmark, reviewed the sign, colour, photography, type, menu detail, useful visit information and mobile usability. Inspected screenshots of Home, The pub, Food & drink, What’s on and Visit at 390, 768 and 1440. Refined type spacing, title wrapping and mobile opening hours priority. Retested 320, 375, 390, 701, 768, 881, 901, 1024, 1061, 1280 and 1440. No overflow or image failures. Navigation, Escape, galleries, menu jumps, internal targets, phone and direction URLs passed. Axe reported zero violations at 390, 768 and 1440. No calls made. Next action — check release and request approval.
 
 Release de2213308f84184f30e86275421bc6d9641ddb8f · Validation 49433547603 and Pages 49433547890 succeeded. QR https://chipbutt.github.io/HospoLP/samples/three-tuns-henley-in-arden/ and all 28 files matched the tested version. Repeated 11 widths, axe scans and keyboard checks on published responses. Rechecked all mobile links waiting for network idle and decoded images. Direct live Chromium loaded the QR page, opened Food & drink and jumped to the wine board. AWAITING_APPROVAL. Next action — await Chip’s explicit approval or amendments. Studley Tap House remains queued.
+
+## Studley Taphouse · 15 December 2026
+Chip approved The Three Tuns (“perfect, next”) at de2213308f84184f30e86275421bc6d9641ddb8f. Studley only. RESEARCHING → DESIGNING → BUILDING → TESTING → REFINING → DEPLOYING.
+Reviewed all five existing templates at 390 and 1440. Both external photos failed, recovered same CAMRA pictures. Keep micropub character, welcome, phone, directions and all five routes. Replaced placeholders, green, small navigation and generic initial with pub's real blue and gold branding, Barlow Condensed and DM Sans locally licensed. First person except the hosts. No shared changes.
+- https://pinttaken.org.uk/wp-content/uploads/PT-Winter-2026.pdf page 9, Studley’s own advertisement — original logo and hop favicon, address, phone, email, dogs, drinks, hours including Monday 4–9pm. Also Autumn 2026 p9. https://pinttaken.org.uk/wp-content/uploads/PT-Summer-2026.pdf p11 places Studley third in Bromsgrove, Redditch & Droitwich CAMRA Pub of the Year 2026.
+- https://camra.org.uk/pubs/studley-tap-house-studley-154096 updated August 2026 — facilities, off-site food welcome, occasional rolls, dogs, parking, buses, music, vinyl, karaoke, Freeview rugby, ciders and rotating casks. Monday noon conflicts with latest pub advert. Prefer the operator. No independent active website verified. Google Maps query returned 200. Original QR kept. https://find-and-update.company-information.service.gov.uk/company/15154191/officers confirms directors' names. CAMRA identifies the image as publican and bar. Confirm individual identities and permission before commercial use.
+- https://www.foodyas.com/GB/Studley/171832662679974/Studley-Taphouse — October-November 2026 posts, dominoes debut and Hicks, same hours as advert. Direct Facebook requires login. CAMRA profile link used. No confirmed Instagram, future dates, full kitchen, detailed mobility information or current prices. No calls or messages sent.
+- https://www.tripadvisor.co.uk/Restaurant_Review-g1214898-d13300402-Reviews-Studley_Taphouse-Studley_Warwickshire_England.html — visitor reviews and photographs. Handpull names transcribed left to right, crisps and cider clips visible. Interactive guide explicitly archival except regular Off the Hook. https://www.caneyscider.co.uk/ for local cider. No claims that past guests are pouring now.
+- Brewing references for strengths and tasting notes: https://sheffield.camra.org.uk/Beer%20Matters%20523.pdf p14, https://yorkshireheart.com/product/blackheart-stout/, https://www.hooky.co.uk/new-permanent-beer-off-the-hook/, https://www.castlerockbrewery.co.uk/beers/harvest-cru/, https://pubsandbeer.co.uk/index.php?BR=16&ID=BRD and https://www.salopianbrewery.co.uk/beer/kashmir/
+- Confirm image and reproduction permissions with pub, photographers and publisher before commercial use.
+- front · https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiUkVEXC9SRUQrMzI5MC0xNzQ3NzAzLTI0MDAtMTU2OS5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjIwMDAsImhlaWdodCI6MTMwNywiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsfX0=
+- doors · https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiUkVEXC9SRUQrMzI5MC0xNjg1NjYtMjQwMC0xNzc0LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjAwMCwiaGVpZ2h0IjoxNDc4LCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGx9fQ==
+- hosts · https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiUkVEXC9SRUQrMzI5MC0xNjM5MjctNzIwLTU0MC5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjcyMCwiaGVpZ2h0Ijo1NDAsImZpdCI6ImNvdmVyIn0sInJvdGF0ZSI6bnVsbH19
+- weatheroak · https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiUkVEXC9SRUQrMzI5MC03NjIxMi02MDAtMzM3LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6NjAwLCJoZWlnaHQiOjMzNywiZml0IjoiY292ZXIifSwicm90YXRlIjpudWxsfX0=
+- wood · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/d1/1d/e6/tasty-beer-and-great.jpg?h=-1&s=1&w=1200
+- cider · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/0e/e8/e1/an-ever-changing-range.jpg?h=-1&s=1&w=1200
+- pumps · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/0e/e8/e2/an-ever-changing-range.jpg?h=-1&s=1&w=1200
+- room · https://pinttaken.org.uk/wp-content/uploads/PT-Winter-2026.pdf p9
+- backbar · https://pinttaken.org.uk/wp-content/uploads/PT-Winter-2026.pdf p9
+- logo · https://pinttaken.org.uk/wp-content/uploads/PT-Winter-2026.pdf p9
+
+Compared to recorded Bulls Head review across branding, photography, copy, visual design, menu depth and functionality. Reviewed Chromium captures of every page at 390, 768 and 1440. Refined pump alignment, phrasing and accessible labels. Repeated checks at 320, 375, 390, 701, 768, 900, 901, 1024, 1201, 1280, 1440. No horizontal overflow or image failures. Five selectors, previous/next wrapping, Show all, jump links, navigation, Escape, phone, email and internal targets passed. Axe reported zero violations at all three screenshot widths. Next action — verify public release then await approval.
