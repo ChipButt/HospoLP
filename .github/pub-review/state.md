@@ -11,7 +11,7 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | --- | --- | --- |
 | The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
-| Studley Tap House | /samples/studley-tap-house/ | DEPLOYING |
+| Studley Tap House | /samples/studley-tap-house/ | AWAITING_APPROVAL |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
@@ -147,3 +147,5 @@ Reviewed all five existing templates at 390 and 1440. Both external photos faile
 - logo · https://pinttaken.org.uk/wp-content/uploads/PT-Winter-2026.pdf p9
 
 Compared to recorded Bulls Head review across branding, photography, copy, visual design, menu depth and functionality. Reviewed Chromium captures of every page at 390, 768 and 1440. Refined pump alignment, phrasing and accessible labels. Repeated checks at 320, 375, 390, 701, 768, 900, 901, 1024, 1201, 1280, 1440. No horizontal overflow or image failures. Five selectors, previous/next wrapping, Show all, jump links, navigation, Escape, phone, email and internal targets passed. Axe reported zero violations at all three screenshot widths. Next action — verify public release then await approval.
+
+Release 7c30378f75fa673bbcd456dd6e1639bc1718b3ab · Validation 49446058772 and Pages 49446058865 succeeded. QR https://chipbutt.github.io/HospoLP/samples/studley-tap-house/ and all 22 files matched the tested site. Repeated Chromium tests directly on the live site at 11 widths with all five handpulls, previous, next, full list, navigation, Escape, jump links, image decode and axe at 390/768/1440. Passed. AWAITING_APPROVAL. Next action — await Chip’s explicit approval or amendments. The Millers Arms remains queued.
