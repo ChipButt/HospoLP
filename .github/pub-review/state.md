@@ -11,8 +11,8 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | --- | --- | --- |
 | The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
-| Studley Tap House | /samples/studley-tap-house/ | AWAITING_APPROVAL |
-| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
+| Studley Tap House | /samples/studley-tap-house/ | APPROVED |
+| The Millers Arms, Pershore | /samples/millers-arms-pershore/ | DEPLOYING |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
@@ -149,3 +149,20 @@ Reviewed all five existing templates at 390 and 1440. Both external photos faile
 Compared to recorded Bulls Head review across branding, photography, copy, visual design, menu depth and functionality. Reviewed Chromium captures of every page at 390, 768 and 1440. Refined pump alignment, phrasing and accessible labels. Repeated checks at 320, 375, 390, 701, 768, 900, 901, 1024, 1201, 1280, 1440. No horizontal overflow or image failures. Five selectors, previous/next wrapping, Show all, jump links, navigation, Escape, phone, email and internal targets passed. Axe reported zero violations at all three screenshot widths. Next action — verify public release then await approval.
 
 Release 7c30378f75fa673bbcd456dd6e1639bc1718b3ab · Validation 49446058772 and Pages 49446058865 succeeded. QR https://chipbutt.github.io/HospoLP/samples/studley-tap-house/ and all 22 files matched the tested site. Repeated Chromium tests directly on the live site at 11 widths with all five handpulls, previous, next, full list, navigation, Escape, jump links, image decode and axe at 390/768/1440. Passed. AWAITING_APPROVAL. Next action — await Chip’s explicit approval or amendments. The Millers Arms remains queued.
+
+15 December 2026 · Chip approved Studley (7c30378f75fa673bbcd456dd6e1639bc1718b3ab) and released The Millers Arms only.
+
+## The Millers Arms · Pershore
+RESEARCHING → DESIGNING → BUILDING → TESTING → REFINING → DEPLOYING
+Inspected all five original pages on mobile and desktop. Preserved Bridge Street welcome, warm red, cream and gold, DM Sans, original ham photo in wider crop, call and map details, navigation, filenames and QR. Replaced generic M, repetitive photography, mobile link strip and placeholder copy. Used locally hosted Lora, the earlier menu's real windmill and spelling in the artwork, brewery spelling in text, and first-person writing. Home, The pub, Food & drink, What’s on and Visit complete.
+
+Sources and asset register (WebP basenames)
+- https://www.wadworth.co.uk/find-a-pub/millers-arms-pershore — bridge, address, phone, food nights, garden, families, music and facilities. Could not establish an active independent site at millersarmspershore.co.uk.
+- https://camra.org.uk/pubs/millers-arms-pershore-111433 — lounge, sign, flowers. March 2026 record for bar and kitchen times, phone, X50, dogs, Sunday quiz and live music. Prefer brewery and CAMRA over older numbers and schedules. Maps destination retained.
+- https://www.facebook.com/p/The-Millers-Arms-100063524352158/ — fire from profile. Limited public feed. No verified Instagram, access specifics or publican names.
+- Restaurantji Pershore Millers Arms public gallery (localdatacdn.com, venue 446389) — garden, music, evening and older printed menu cropped for mark and mill only.
+- https://www.tripadvisor.co.uk/Attraction_Review-g677734-d5913274-Reviews-The_Millers_Arms-Pershore_Worcestershire_England.html — pie, ham, scampi, beer, dog. Review dated 10 March 2026 supersedes previous menu. https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/a5/99/a8/caption.jpg?h=-1&s=1&w=1600 — all 12 items and prices transcribed, sample dated. No verified separate Sunday prices, current dietary labels, children’s menu or priced drinks list.
+- https://www.westmidlands.camra.org.uk/viewnode.php?id=74332 and https://www.wadworth.co.uk/beers/6x plus /beers/horizon and /beers/swordfish for cask beers, strengths and tasting notes. Pairings editorial.
+- https://www.slapmag.co.uk/music-sessions/ and https://www.useyourlocal.com/pubs/millers-arms-pershore-108594/ for folk and music. Confirm dates, times, current menu, artwork and image permissions with owner before commercial use.
+
+Compared with Bulls Head benchmark review for identity, layout, photography, legibility, dining depth, copy and usability. Inspected full Chromium screenshots for each page at 390/768/1440, refined beer and musician crops, footer links and food navigation. Retested across 12 widths from 320 to 1440. All 60 page checks passed including image decoding, overflow, navigation, Escape, 12 menu prices, jump links and beer details as applicable. Zero axe violations at three screenshot widths. Internal paths, fragments, phone targets, robots, JS syntax, JSON and required repository files passed. Next action — verify public deployment.
