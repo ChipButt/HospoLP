@@ -14,7 +14,7 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | Studley Tap House | /samples/studley-tap-house/ | APPROVED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | APPROVED |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | APPROVED |
-| The Eagle, Redditch | /samples/eagle-redditch/ | DEPLOYING |
+| The Eagle, Redditch | /samples/eagle-redditch/ | AWAITING_APPROVAL |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
 | The Rising Sun, Redditch | /samples/rising-sun-redditch/ | QUEUED |
 | Black Tap, Redditch | /samples/black-tap-redditch/ | QUEUED |
@@ -225,3 +225,5 @@ All five existing pages inspected at mobile and desktop before changes. Kept ori
 - pull https://www.theakstons.co.uk/cdn/shop/files/Theakston.October2020.276.jpg?v=1635177709
 
 Compared identity, layout, imagery, copy, dining relevance, drink depth, navigation and usability to recorded Bulls Head benchmark. Reviewed 15 screenshots in Chromium at 390/768/1440, refined historic image, garden, beer and frontage framing, beer notes, routes and copy. Repeated across 10 widths 320–1440, 50 pages passed. Zero axe violations at three review widths. No overflow, missing images or repeated main images. Navigation, Escape, beer notes, anchors, UK weekday hours shared with Visit, JS, phone targets, map destination, internal links, noindex, JSON and required repo files checked. Next action — verify Pages.
+
+Release 95e38ac376a2839accadd2dcff7d1e24305cf7a7 · Validation 49554902153 and Pages 49554902152 succeeded. QR https://chipbutt.github.io/HospoLP/samples/eagle-redditch/ and all 22 files matched tested bytes. Live Chromium passed all five pages at 390/768/1440 including navigation, Escape, images, beer notes, jumps, hours and axe. AWAITING_APPROVAL. Next action — await Chip’s approval or amendments. The Park Inn remains queued.
