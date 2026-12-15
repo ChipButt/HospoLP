@@ -13,7 +13,7 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
 | Studley Tap House | /samples/studley-tap-house/ | APPROVED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | APPROVED |
-| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | DEPLOYING |
+| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | AWAITING_APPROVAL |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
 | The Rising Sun, Redditch | /samples/rising-sun-redditch/ | QUEUED |
@@ -194,3 +194,5 @@ Research, evidence and WebP source register
 - bach https://www.wyevalleybrewery.co.uk/media/5801/wvb-web-hero-image-butty-202510-01.jpg
 
 Reviewed all pages against recorded Bulls Head criteria for brand, photography, copy, navigation, menu usability and overall finish. Checked 15 full-page screenshots at 390/768/1440. Refined the pump crops, mobile filters, copy and arrow rendering. Repeated 50 Chromium page tests across 10 widths from 320 to 1440. No overflow or missing images. Tested navigation, Escape, credits, food anchors and all five ale selections, zero axe violations at 390/768/1440. Internal links, fragments, phone hrefs, robots, JS, JSON and required file checks passed. Next action — verify release.
+
+Release a07235df992bf06061e22d636c6d2a3e403d918d · Validation 49477654966 and Pages 49477655110 succeeded. QR https://chipbutt.github.io/HospoLP/samples/talbot-inn-pershore/ and all 24 files matched tested bytes. Live Chromium passed all five pages at 390/768/1440 including navigation, Escape, credits, images, ale filters, jumps and axe. AWAITING_APPROVAL. Next action — await Chip’s approval or amendments. The Eagle remains queued.
