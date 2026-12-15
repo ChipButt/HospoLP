@@ -139,3 +139,14 @@ details{text-align:left;margin-top:1em}
   #filters button{height:100%}
   #filters[hidden]{display:none}
 }
+.brew-photos{position:relative;padding:0 11% 20% 0}
+.brew-photos img{height:auto}
+.brew-photos figure+figure{position:absolute;bottom:0;right:0;width:57%;border:6px solid #eee4cf}
+.brew-photos figcaption{top:0;bottom:auto}
+.brew-photos figure+figure figcaption{top:auto;bottom:0}
+.alternatives{text-align:center;padding-block:clamp(42px,5vw,76px)}
+.alternatives p{margin:1em auto 1.45em}
+@media(max-width:900px){
+  .brew-photos figcaption{font-size:.72rem;padding:4px 8px}
+  .brew-photos figure+figure{border-width:4px}
+}

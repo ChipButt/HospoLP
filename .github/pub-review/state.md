@@ -13,7 +13,7 @@ Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources,
 | The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | APPROVED |
 | Studley Tap House | /samples/studley-tap-house/ | APPROVED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | APPROVED |
-| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | AWAITING_APPROVAL |
+| The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | DEPLOYING |
 | The Eagle, Redditch | /samples/eagle-redditch/ | QUEUED |
 | The Park Inn, Redditch | /samples/park-inn-redditch/ | QUEUED |
 | The Rising Sun, Redditch | /samples/rising-sun-redditch/ | QUEUED |
@@ -196,3 +196,12 @@ Research, evidence and WebP source register
 Reviewed all pages against recorded Bulls Head criteria for brand, photography, copy, navigation, menu usability and overall finish. Checked 15 full-page screenshots at 390/768/1440. Refined the pump crops, mobile filters, copy and arrow rendering. Repeated 50 Chromium page tests across 10 widths from 320 to 1440. No overflow or missing images. Tested navigation, Escape, credits, food anchors and all five ale selections, zero axe violations at 390/768/1440. Internal links, fragments, phone hrefs, robots, JS, JSON and required file checks passed. Next action — verify release.
 
 Release a07235df992bf06061e22d636c6d2a3e403d918d · Validation 49477654966 and Pages 49477655110 succeeded. QR https://chipbutt.github.io/HospoLP/samples/talbot-inn-pershore/ and all 24 files matched tested bytes. Live Chromium passed all five pages at 390/768/1440 including navigation, Escape, credits, images, ale filters, jumps and axe. AWAITING_APPROVAL. Next action — await Chip’s approval or amendments. The Eagle remains queued.
+
+15 December 2026 · Talbot AMENDMENTS_REQUIRED → REFINING → TESTING → DEPLOYING. Chip flagged repetitive photos and the impression of meals without a menu. Rechecked public listings. Inapub’s menu tab only says traditional and no current menu or verified service details surfaced. Removed meal claims, lunch prompts and food labels from pages and metadata. Preserved food-drink.html for links. Replaced repeated beer and street scenes and added photo features. Still no authenticated inside or beer garden pictures. Keep commercial permissions check.
+- Wye Valley Brewery, https://www.wyevalleybrewery.co.uk/our-brewery/ and homepage. Brewer https://www.wyevalleybrewery.co.uk/media/5824/wvb2-006.jpg and hops https://www.wyevalleybrewery.co.uk/media/5775/wvb-cinemagraph-still-1.jpg
+- Park, Abbey and Avon images credited in footer, CC BY-SA 2.0. Local programme https://www.pershoreabbey.org.uk/service-events/ and five-mile council walk checked.
+- infopark4 https://commons.wikimedia.org/wiki/File:Abbey_Park_-_geograph.org.uk_-_7985735.jpg
+- infopark11 https://commons.wikimedia.org/wiki/File:British_armed_forces_memorial_in_Abbey_Park_-_geograph.org.uk_-_5199105.jpg
+- inforiver8 https://commons.wikimedia.org/wiki/File:Boats_on_the_River_Avon_at_Pershore_-_geograph.org.uk_-_5554815.jpg
+- walk https://www.worcestershire.gov.uk/council-services/travel-and-highways/walking-wheeling-and-cycling/walks-worcestershire/pershore-bridges-circular-walk
+Retested 50 page and viewport combinations in Chromium, inspected all pages at 390/768/1440, axe clean. Navigation, Escape, filter options, credits, jumps, unique main images (16), file paths, robots and repository checks passed. Next verify Pages.
