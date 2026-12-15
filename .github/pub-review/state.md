@@ -9,8 +9,8 @@ Golden Cross original five pages inspected on both. Keep routes, crossroads them
 Unstarted rows below are QUEUED at baseline 162dee0. For each, research/sources, assets, menus, pages, tests and deployment are pending, feedback and approval absent. Next action after predecessor approval is to inspect existing work and research that venue. No other issues assessed.
 | Venue | Existing route | Status |
 | --- | --- | --- |
-| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | AWAITING_APPROVAL |
-| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | QUEUED |
+| The Royal Oak, Evesham | /samples/royal-oak-evesham/ | APPROVED |
+| The Three Tuns, Henley-in-Arden | /samples/three-tuns-henley-in-arden/ | DEPLOYING |
 | Studley Tap House | /samples/studley-tap-house/ | QUEUED |
 | The Millers Arms, Pershore | /samples/millers-arms-pershore/ | QUEUED |
 | The Talbot Inn, Pershore | /samples/talbot-inn-pershore/ | QUEUED |
@@ -97,3 +97,29 @@ Reviewed all eight previous pages at phone and desktop widths before changing th
 Compared with the recorded Bulls Head desktop/mobile inspection. Specific gold oak branding, current interiors, mobile menu and price legibility, richer table booking and meal detail, and preserved bespoke design. Reviewed screenshots of all eight pages plus menu variants at 390, 768 and 1440. Corrected tablet overflow, price alignment, column balance and duplicate accessible labels. Repeated Chromium checks at 320, 390, 768, 881, 1024, 1440. Images decoded, no horizontal overflow, navigation toggle, Escape, lightbox, menu switches and Sunday link passed. Axe clean at 390 and 1440. Verified internal links and indexing protection. Map iframe excluded during local tests, checked Google URL separately (HTTP 200). Next action — verify public deployment, then await Chip’s decision.
 
 Release 309fa4a760d7408e688571181a3d7c4429241a01 · Validate website 49423225969 and Pages 49423225932 succeeded. Original QR https://chipbutt.github.io/HospoLP/samples/royal-oak-evesham/ and all 34 files matched the tested version byte for byte. Live Chrome followed See our menus and switched between three menu views. Repeated six-width Chromium tests on published responses, including image decoding, gallery, navigation and axe at 390/1440. Locally simulated 24, 25 and 26 December for seasonal menu retirement. No pending site changes. AWAITING_APPROVAL. Next action — await Chip’s explicit approval or amendments. Three Tuns remains queued.
+
+## The Three Tuns, Henley-in-Arden · 15 December 2026
+Chip approved The Royal Oak (“perfect, next”) at 309fa4a760d7408e688571181a3d7c4429241a01. Three Tuns only. RESEARCHING → DESIGNING → BUILDING → TESTING → REFINING → DEPLOYING.
+Reviewed all five original pages in Chromium at 390 and 1440. Preserve navy/gold, High Street welcome, two rooms, CAMRA honours, real handpull and bench images, phone, directions and all addresses. The original CAMRA image returned 404. Placeholder menus, fictitious initial, sales notes, repeated photos and tiny navigation justified replacing the shared template locally. Used the real blue sign and three barrels, Bitter and Source Sans 3 with licences, local WebP photography and pub voice. No shared code or showcase changes.
+- https://camra.org.uk/pubs/three-tuns-henley-in-arden-147164 (updated 7 May 2026), https://www.solihull.camra.org.uk/viewnode.php?id=39455 and https://www.westmidlands.camra.org.uk/viewnode.php?id=279713 — address, phone, daily opening hours, five ales, no meals, cobs, sausage rolls, awards 2022–24, pub games, sport, dogs, families, access limitations and transport. https://www.ourwarwickshire.org.uk/content/catalogue_her/three-tuns-public-house-high-street-henley-in-arden supports 1806. Google Maps directions retained, consent wall on direct request. CAMRA lists no website. No verified active own domain or Instagram. Facebook profiles linked from directories require login, both Google and Facebook pictures reviewed via public gallery below. Avoid names from historic reviews, dated pricing, unconfirmed events or information for Henley-on-Thames.
+- https://www.restaurantji.co.uk/warwickshire/henley-in-arden/the-three-tuns-/ and https://www.tripadvisor.co.uk/Attraction_Review-g504196-d8153174-Reviews-The_Tree_Tuns-Henley_in_Arden_Warwickshire_England.html and https://www.pubsgalore.co.uk/pubs/38601/ — reviews, pub photographs and boards. Red, white, rosé and sparkling lists from two different photographed chalkboards. Prices differ and dates are uncertain. No guest ale or current prices promised.
+- https://bathams.co.uk/our-beers/ · https://www.sharpsbrewery.co.uk/blogs/beer/doom-bar · https://www.wyevalleybrewery.co.uk/our-beers/butty-bach/ · https://camra.org.uk/beers/church-end-goats-milk-session-pale-ale-2182 and https://solihull.camra.org.uk/viewnode.php?id=57358 — cask tasting guide and strengths.
+- Confirm photo rights, customer consent and current offers before commercial use. tuns.webp is cropped from sign. Butty Bach is a credited brewery product photo. Others are of the actual pub. Additional white wine board reference https://cdn7.localdatacdn.com/warwickshire/henley-in-arden/144238/original/Olimxxswf9.jpg
+- terrace · https://cdn5.localdatacdn.com/warwickshire/henley-in-arden/144238/original/Bzv6b8fufc.jpg
+- front · https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiU09MXC9TT0wrMzczNS0xMzQ4NzYtMjQwMC0xNzY4LmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MjAwMCwiaGVpZ2h0IjoxNDczLCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGx9fQ==
+- sign · https://d2s8km3brsjp0y.cloudfront.net/eyJidWNrZXQiOiJ3aGF0cHViIiwia2V5IjoiU09MXC9TT0wrMzczNS0xMzQ4NzctMTIwMC0xNjgyLmpwZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJ3aWR0aCI6MTIwMCwiaGVpZ2h0IjoxNjgyLCJmaXQiOiJjb3ZlciJ9LCJyb3RhdGUiOm51bGx9fQ==
+- pumps · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/60/50/40/caption.jpg?h=-1&s=1&w=1200
+- bar · https://cdn10.localdatacdn.com/warwickshire/henley-in-arden/144238/original/TTo6yqdh48.jpg
+- bathams · https://cdn10.localdatacdn.com/warwickshire/henley-in-arden/144238/original/yLN2v0q8Nb.jpg
+- goat · https://cdn6.localdatacdn.com/warwickshire/henley-in-arden/144238/original/5ix327Sk2B.jpg
+- fire · https://cdn5.localdatacdn.com/warwickshire/henley-in-arden/144238/original/Jn3IPo2pw9.jpg
+- snug · https://cdn9.localdatacdn.com/warwickshire/henley-in-arden/144238/original/LRUbJZODx7.jpg
+- dogs · https://cdn9.localdatacdn.com/warwickshire/henley-in-arden/144238/original/o9i91NO4kV.jpg
+- visitors · https://cdn6.localdatacdn.com/warwickshire/henley-in-arden/144238/original/JGt21bTVMm.jpg
+- dancers · https://cdn6.localdatacdn.com/warwickshire/henley-in-arden/144238/original/MHMBbV0fHp.jpg
+- outside · https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/60/50/3f/caption.jpg?h=-1&s=1&w=1200
+- butty · https://www.wyevalleybrewery.co.uk/media/5802/wvb-web-hero-image-butty-202510-01.jpg
+- rioja · https://cdn9.localdatacdn.com/warwickshire/henley-in-arden/144238/original/jHMQ3MRiKg.jpg
+- pale · https://cdn10.localdatacdn.com/warwickshire/henley-in-arden/144238/original/pFnkF6ILql.jpg
+
+Against the recorded Bulls Head benchmark, reviewed the sign, colour, photography, type, menu detail, useful visit information and mobile usability. Inspected screenshots of Home, The pub, Food & drink, What’s on and Visit at 390, 768 and 1440. Refined type spacing, title wrapping and mobile opening hours priority. Retested 320, 375, 390, 701, 768, 881, 901, 1024, 1061, 1280 and 1440. No overflow or image failures. Navigation, Escape, galleries, menu jumps, internal targets, phone and direction URLs passed. Axe reported zero violations at 390, 768 and 1440. No calls made. Next action — check release and request approval.
